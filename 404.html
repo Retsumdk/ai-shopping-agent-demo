@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shopping Agent — one request, one honest answer</title>
+    <meta name="description" content="Describe what you need. The agent reads the shops, applies your rules and explains one choice." />
+    <meta name="theme-color" content="#1b4d3e" />
+    <link rel="manifest" href="/ai-shopping-agent-demo/manifest.webmanifest" />
+    <link rel="icon" href="/ai-shopping-agent-demo/icons/icon-192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/ai-shopping-agent-demo/icons/icon-192.png" />
+    <p id="boot-note" class="boot-note" role="status">Starting the shopping engine in this browser…</p>
+    <p class="boot-note small" id="boot-detail">The demo runs the same Python engine as the product, compiled to WebAssembly in your tab. The first load takes a few seconds; everything you type stays in this browser.</p>
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.28.0/full/pyodide.js"></script>
+    <script src="/ai-shopping-agent-demo/boot.js"></script>
+    <script type="module" crossorigin src="/ai-shopping-agent-demo/assets/index-C2x_O9LN.js"></script>
+    <link rel="stylesheet" crossorigin href="/ai-shopping-agent-demo/assets/index-BRM8MkXU.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
